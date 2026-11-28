@@ -51,6 +51,8 @@ jobs:
             condemnation_role_sync.py \
             condemnation_private_threads.py \
             suggestions_repository.py \
+            message_automation.py \
+            member_rejoin_restore.py \
             sqlite_contract.py \
             tests/test_condemnation_repository.py \
             tests/test_condemnation_role_restore.py \
@@ -65,6 +67,9 @@ jobs:
             tests/test_suggestion_panel_persistence.py \
             tests/test_personality_pending_cleanup.py \
             tests/test_activity_persistence.py \
+            tests/test_message_automation.py \
+            tests/test_member_rejoin_restore.py \
+            tests/test_sqlite_contract.py \
             tests/test_condemn_default_reason_test_only.py \
             > "$RUNNER_TEMP/private-check.log" 2>&1
           compile_status=$?
@@ -85,6 +90,9 @@ jobs:
               test_suggestion_panel_persistence \
               test_personality_pending_cleanup \
               test_activity_persistence \
+              test_message_automation \
+              test_member_rejoin_restore \
+              test_sqlite_contract \
               >> "$RUNNER_TEMP/private-check.log" 2>&1
             test_status=$?
           else
