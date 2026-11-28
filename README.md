@@ -41,3 +41,6 @@ Este repositorio contiene únicamente el workflow público que solicita un runne
 
 Este primer workflow comprueba el runner público y el bloque de modularización de condenas. No sustituye todavía todos los workflows de regresión del repositorio privado.
 Una vez comprobado que asigna runner, se puede ampliar por etapas copiando sus comandos de CI sin publicar la fuente ni los informes internos.
+
+
+La suite de reingreso incluye una regresión de rollback atómico para la migración de snapshots de roles.
