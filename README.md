@@ -66,3 +66,5 @@ Run CI with improved sanitized diagnostics for the SQLite AST audit regression.
 Rerun static SQLite inventory with corrected CI failure diagnostics.
 
 Rerun after correcting the static SQLite scanner's regex construction.
+
+Rerun SQLite static audit after correcting SQL verb detection.
