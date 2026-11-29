@@ -60,3 +60,5 @@ A read-only AST inventory now reports SQLite connection factories and SQL/DDL ca
 The SQLite audit's SQL tokenization was corrected before accepting its inventory output.
 
 SQLite audit test imports its local tool directly and treats pre-existing AST parse findings as report data rather than test failures.
+
+Run CI with improved sanitized diagnostics for the SQLite AST audit regression.
