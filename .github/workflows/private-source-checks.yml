@@ -140,7 +140,11 @@ jobs:
               location = f"{Path(frame.group(1)).name}:{frame.group(2)}" if frame else "location unavailable"
               print(f"- {name} [{location}; {kind}]")
           if not reported:
-              print("Regression test command failed; no test identifiers were available.")
+              print("Regression test command failed; sanitized runner summary:")
+              for line in output.splitlines():
+                  clean = re.sub(r"\\x1b\\[[0-9;]*m", "", line).strip()
+                  if re.match(r"^(?:Ran [0-9]+ tests?|FAILED \\( |OK$|ImportError:|ModuleNotFoundError:|AssertionError:|SyntaxError:|TypeError:|AttributeError:|NameError:)", clean):
+                      print(clean[:220])
           PY
             fi
             exit 1
