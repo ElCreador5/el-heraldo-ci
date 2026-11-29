@@ -58,3 +58,5 @@ The focused SQLite consumer audit adds evidence-ledger ownership, rollback, dupl
 A read-only AST inventory now reports SQLite connection factories and SQL/DDL call sites from the private Pruebas checkout; it does not import the bot or open a database.
 
 The SQLite audit's SQL tokenization was corrected before accepting its inventory output.
+
+SQLite audit test imports its local tool directly and treats pre-existing AST parse findings as report data rather than test failures.
