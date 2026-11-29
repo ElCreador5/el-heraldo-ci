@@ -51,3 +51,6 @@ La suite de reingreso también comprueba reclamación exclusiva de snapshots, re
 La prueba de reclamación cubre también la recuperación de una concesión vencida y el rollback completo de las columnas nuevas.
 
 Reejecución después de corregir la sintaxis de la prueba de vencimiento de la concesión de reingreso.
+
+
+The focused SQLite consumer audit adds evidence-ledger ownership, rollback, duplicate-claim and receipt-persistence regressions, and includes personal embeds and role connections suites.
