@@ -54,6 +54,10 @@ jobs:
             message_automation.py \
             member_rejoin_restore.py \
             sqlite_contract.py \
+            personal_embeds.py \
+            personal_publications.py \
+            role_connections.py \
+            evidence_archive.py \
             tests/test_condemnation_repository.py \
             tests/test_condemnation_role_restore.py \
             tests/test_condemnation_pardon_runtime.py \
@@ -70,6 +74,10 @@ jobs:
             tests/test_message_automation.py \
             tests/test_member_rejoin_restore.py \
             tests/test_sqlite_contract.py \
+            tests/test_personal_embeds_public.py \
+            tests/test_role_connections.py \
+            tests/test_evidence_archive_channel.py \
+            tests/test_evidence_archive_ledger.py \
             tests/test_condemn_default_reason_test_only.py \
             > "$RUNNER_TEMP/private-check.log" 2>&1
           compile_status=$?
@@ -93,6 +101,10 @@ jobs:
               test_message_automation \
               test_member_rejoin_restore \
               test_sqlite_contract \
+              test_personal_embeds_public \
+              test_role_connections \
+              test_evidence_archive_channel \
+              test_evidence_archive_ledger \
               >> "$RUNNER_TEMP/private-check.log" 2>&1
             test_status=$?
           else
