@@ -62,3 +62,5 @@ The SQLite audit's SQL tokenization was corrected before accepting its inventory
 SQLite audit test imports its local tool directly and treats pre-existing AST parse findings as report data rather than test failures.
 
 Run CI with improved sanitized diagnostics for the SQLite AST audit regression.
+
+Rerun static SQLite inventory with corrected CI failure diagnostics.
