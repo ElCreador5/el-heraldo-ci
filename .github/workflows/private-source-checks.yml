@@ -141,9 +141,12 @@ jobs:
               print(f"- {name} [{location}; {kind}]")
           if not reported:
               print("Regression test command failed; sanitized runner summary:")
+              prefixes = ("Ran ", "FAILED", "OK", "ImportError:", "ModuleNotFoundError:",
+                          "AssertionError:", "SyntaxError:", "TypeError:", "AttributeError:",
+                          "NameError:", "Traceback")
               for line in output.splitlines():
-                  clean = re.sub(r"\\x1b\\[[0-9;]*m", "", line).strip()
-                  if re.match(r"^(?:Ran [0-9]+ tests?|FAILED \\( |OK$|ImportError:|ModuleNotFoundError:|AssertionError:|SyntaxError:|TypeError:|AttributeError:|NameError:)", clean):
+                  clean = line.strip()
+                  if clean.startswith(prefixes):
                       print(clean[:220])
           PY
             fi
