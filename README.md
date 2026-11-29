@@ -54,3 +54,5 @@ Reejecución después de corregir la sintaxis de la prueba de vencimiento de la 
 
 
 The focused SQLite consumer audit adds evidence-ledger ownership, rollback, duplicate-claim and receipt-persistence regressions, and includes personal embeds and role connections suites.
+
+A read-only AST inventory now reports SQLite connection factories and SQL/DDL call sites from the private Pruebas checkout; it does not import the bot or open a database.
