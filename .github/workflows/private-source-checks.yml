@@ -157,4 +157,4 @@ jobs:
 
       - name: Inventory SQLite connection and SQL sites (read-only)
         working-directory: private-source
-        run: python tools/sqlite_audit.py
+        run: python tools/sqlite_audit.py --summary-only
