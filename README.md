@@ -68,3 +68,5 @@ Rerun static SQLite inventory with corrected CI failure diagnostics.
 Rerun after correcting the static SQLite scanner's regex construction.
 
 Rerun SQLite static audit after correcting SQL verb detection.
+
+Final rerun after filtering SQL keywords from inferred table names in the SQLite inventory.
