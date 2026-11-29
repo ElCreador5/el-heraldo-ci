@@ -44,3 +44,6 @@ Una vez comprobado que asigna runner, se puede ampliar por etapas copiando sus c
 
 
 La suite de reingreso incluye una regresión de rollback atómico para la migración de snapshots de roles.
+
+
+La suite de reingreso también comprueba reclamación exclusiva de snapshots, restauración parcial y conservación de roles fallidos para reintento.
