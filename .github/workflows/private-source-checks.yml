@@ -27,6 +27,10 @@ jobs:
           path: private-source
           persist-credentials: false
 
+      - name: Record checked-out private revision
+        working-directory: private-source
+        run: echo "Private source revision: $(git rev-parse HEAD)"
+
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
