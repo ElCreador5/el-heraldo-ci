@@ -64,3 +64,5 @@ SQLite audit test imports its local tool directly and treats pre-existing AST pa
 Run CI with improved sanitized diagnostics for the SQLite AST audit regression.
 
 Rerun static SQLite inventory with corrected CI failure diagnostics.
+
+Rerun after correcting the static SQLite scanner's regex construction.
