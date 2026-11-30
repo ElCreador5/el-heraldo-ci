@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Validate personal, role-connection, evidence and suggestions feature-local migrations.
+# Revalidate Role Connections after restoring its public schema contract constant.
 
 on:
   workflow_dispatch:
