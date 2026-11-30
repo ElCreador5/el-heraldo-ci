@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Revalidate rejoin TABLE_SQL host compatibility and scoped migration contracts.
+# Re-run checks against latest Pruebas commit including Enzonic TABLE_SQL compatibility.
 
 on:
   workflow_dispatch:
