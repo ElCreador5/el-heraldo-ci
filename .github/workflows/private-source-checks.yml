@@ -58,6 +58,8 @@ jobs:
             condemnation_private_threads.py \
             suggestions_repository.py \
             message_automation.py \
+            message_components.py \
+            embed_schedules.py \
             member_rejoin_restore.py \
             sqlite_contract.py \
             tools/sqlite_audit.py \
@@ -86,6 +88,8 @@ jobs:
             tests/test_personality_pending_cleanup.py \
             tests/test_activity_persistence.py \
             tests/test_message_automation.py \
+            tests/test_message_editors.py \
+            tests/test_embed_schedules.py \
             tests/test_member_rejoin_restore.py \
             tests/test_sqlite_contract.py \
             tests/test_personal_embeds_public.py \
