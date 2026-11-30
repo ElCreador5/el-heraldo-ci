@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Re-run checks against latest Pruebas commit including Enzonic TABLE_SQL compatibility.
+# Revalidate Enzonic baseline fingerprint against feature-owned SQLite stores and ledgers.
 
 on:
   workflow_dispatch:
@@ -47,8 +47,8 @@ jobs:
       - name: Verify Enzonic rejoin schema compatibility
         working-directory: private-source
         run: |
-          python -m py_compile member_rejoin_restore.py enzonic_test_host.py tests/test_member_rejoin_restore.py
-          PYTHONPATH="tests:." python -m unittest -v test_member_rejoin_restore
+          python -m py_compile member_rejoin_restore.py enzonic_test_host.py tests/test_member_rejoin_restore.py tests/test_enzonic_rejoin_schema.py
+          PYTHONPATH="tests:." python -m unittest -v test_member_rejoin_restore test_enzonic_rejoin_schema
 
       - name: Compile condemnation modules and run focused regression tests
         working-directory: private-source
