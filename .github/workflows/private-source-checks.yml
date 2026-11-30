@@ -95,6 +95,7 @@ jobs:
             tests/test_member_rejoin_restore.py \
             tests/test_sqlite_contract.py \
             tests/test_personal_embeds_public.py \
+            tests/test_embed_names.py \
             tests/test_role_connections.py \
             tests/test_evidence_archive_channel.py \
             tests/test_evidence_archive_ledger.py \
@@ -126,6 +127,7 @@ jobs:
               test_persistence_migration_pilot \
               test_persistence_schema_inspector \
               test_personal_embeds_public \
+              test_embed_names \
               test_role_connections \
               test_evidence_archive_channel \
               test_evidence_archive_ledger \
