@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Include lazy moderation repository migration tests in the private-source suite.
+# Rerun after repairing stale moderation repository test fixtures.
 
 on:
   workflow_dispatch:
