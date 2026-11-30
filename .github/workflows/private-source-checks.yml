@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Revalidate latest private Pruebas migration pilot revision.
+# Validate latest private Pruebas revision, including feature-local migration ledgers.
 
 on:
   workflow_dispatch:
