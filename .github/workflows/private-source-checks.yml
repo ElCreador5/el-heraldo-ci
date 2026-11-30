@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Revalidate scoped migration V2 base-schema contracts for rejoin and message automation.
+# Revalidate rejoin TABLE_SQL host compatibility and scoped migration contracts.
 
 on:
   workflow_dispatch:
