@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Re-run after correcting legacy-ledger rollback fixtures in feature migration tests.
+# Validate personal embed/publication stores against feature-local migration ledgers.
 
 on:
   workflow_dispatch:
