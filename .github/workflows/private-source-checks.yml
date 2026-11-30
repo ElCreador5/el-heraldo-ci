@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Revalidate Enzonic baseline fingerprint against feature-owned SQLite stores and ledgers.
+# Revalidate latest Pruebas baseline fingerprint commit after the regression tests were added.
 
 on:
   workflow_dispatch:
