@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Include scheduler and message-component migration tests in the private-source suite.
+# Include lazy moderation repository migration tests in the private-source suite.
 
 on:
   workflow_dispatch:
