@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Rerun after repairing stale moderation repository test fixtures.
+# Validate custom embeds and all remaining lazy moderation schema migrations.
 
 on:
   workflow_dispatch:
