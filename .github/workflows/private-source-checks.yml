@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Validate personal embed/publication stores against feature-local migration ledgers.
+# Validate personal, role-connection, evidence and suggestions feature-local migrations.
 
 on:
   workflow_dispatch:
