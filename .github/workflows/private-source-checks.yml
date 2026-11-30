@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Revalidate all application profiles after fixing optional-table profile support.
+# Revalidate after aligning core profile expectations with lazy optional tables.
 
 on:
   workflow_dispatch:
