@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Validate all 39 application table profiles and partial feature-store generations.
+# Revalidate all application profiles after fixing optional-table profile support.
 
 on:
   workflow_dispatch:
