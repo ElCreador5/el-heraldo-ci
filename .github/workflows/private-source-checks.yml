@@ -44,6 +44,12 @@ jobs:
           python -m pip install --disable-pip-version-check -r requirements-ci.txt -r requirements-backup.txt
           python -m pip check
 
+      - name: Verify Enzonic rejoin schema compatibility
+        working-directory: private-source
+        run: |
+          python -m py_compile member_rejoin_restore.py enzonic_test_host.py tests/test_member_rejoin_restore.py
+          PYTHONPATH="tests:." python -m unittest -v test_member_rejoin_restore
+
       - name: Compile condemnation modules and run focused regression tests
         working-directory: private-source
         shell: bash
