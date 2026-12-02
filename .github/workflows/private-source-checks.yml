@@ -1,5 +1,5 @@
 name: El Heraldo - private source checks
-# Revalidate latest Pruebas baseline fingerprint commit after the regression tests were added.
+# Validate Enzonic safe baseline-object diagnostics against private Pruebas.
 
 on:
   workflow_dispatch:
