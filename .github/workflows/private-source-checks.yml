@@ -71,6 +71,7 @@ jobs:
             sqlite_contract.py \
             tools/sqlite_audit.py \
             tests/test_sqlite_audit.py \
+            tests/test_honeypot_migrations.py \
             tools/persistence_migration_pilot.py \
             tools/persistence_migrations.py \
             tools/persistence_schema_inspector.py \
@@ -130,6 +131,7 @@ jobs:
               test_member_rejoin_restore \
               test_sqlite_contract \
               test_sqlite_audit \
+              test_honeypot_migrations \
               test_persistence_migration_pilot \
               test_persistence_schema_inspector \
               test_personal_embeds_public \
